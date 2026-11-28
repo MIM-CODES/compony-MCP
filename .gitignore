@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+build/
+dist/
+
+# کیفیت و تست
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# محیط و داده‌ی محلی (هیچ‌گاه commit نمی‌شود)
+.env
+.env.*
+!.env.example
+data/
+*.db
+*.db-wal
+*.db-shm
